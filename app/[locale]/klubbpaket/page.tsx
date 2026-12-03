@@ -13,6 +13,10 @@ const productUrls = {
   contact: "https://alpine.masteryhub.se/contact",
   bookDemoFooter:
     "https://alpine.masteryhub.se/contact?demo=true&utm_source=alpine_mastery&utm_medium=cta&utm_campaign=club_conversion&utm_content=book_demo_footer",
+  startTrialBanner:
+    "https://alpine.masteryhub.se/club-packages?level=small&utm_source=alpine_mastery&utm_medium=cta&utm_campaign=club_conversion&utm_content=start_organization#club-trial",
+  bookDemoBanner:
+    "https://alpine.masteryhub.se/contact?demo=true&source=club_blog&subject=Club%20demo&utm_source=alpine_mastery&utm_medium=cta&utm_campaign=club_conversion&utm_content=book_demo_footer",
   demoVideo: "https://alpine.masteryhub.se/demo-video.mp4",
 };
 
@@ -1623,14 +1627,14 @@ export default async function KlubbpaketPage({ params }: { params: Promise<{ loc
           <p className="mx-auto mt-3 max-w-xl text-text-secondary">{copy.footerCtaDesc}</p>
           <div className="mt-8 flex flex-col justify-center gap-4 sm:flex-row">
             <AppLink
-              href={productUrls.startOrg}
+              href={productUrls.startTrialBanner}
               placement="banner_free"
               className="inline-flex items-center justify-center rounded-xl bg-accent px-8 py-4 text-base font-bold text-bg-primary transition hover:bg-accent-hover"
             >
               {copy.ctaStartOrg}
             </AppLink>
             <AppLink
-              href={productUrls.bookDemoFooter}
+              href={productUrls.bookDemoBanner}
               placement="banner_account"
               className="inline-flex items-center justify-center rounded-xl border border-accent px-8 py-4 text-base font-semibold text-accent transition hover:bg-accent/10"
             >
