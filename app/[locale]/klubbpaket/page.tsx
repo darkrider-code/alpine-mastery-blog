@@ -1,7 +1,6 @@
 import { getOpenGraphLocale } from "@/lib/landingMetadata";
 import AppLink from "@/components/AppLink";
 import type { Metadata } from "next";
-import CTABanner from "@/components/CTABanner";
 import ClubPricing from "@/components/ClubPricing";
 import { CLUB_PRICES_SEK } from "@/lib/consumerPricing";
 import { SUPPORTED_LOCALES } from "@/lib/translations";
@@ -14,6 +13,10 @@ const productUrls = {
   contact: "https://alpine.masteryhub.se/contact",
   bookDemoFooter:
     "https://alpine.masteryhub.se/contact?demo=true&utm_source=alpine_mastery&utm_medium=cta&utm_campaign=club_conversion&utm_content=book_demo_footer",
+  startTrialBanner:
+    "https://alpine.masteryhub.se/club-packages?level=small&utm_source=alpine_mastery&utm_medium=cta&utm_campaign=club_conversion&utm_content=start_organization#club-trial",
+  bookDemoBanner:
+    "https://alpine.masteryhub.se/contact?demo=true&source=club_blog&subject=Club%20demo&utm_source=alpine_mastery&utm_medium=cta&utm_campaign=club_conversion&utm_content=book_demo_footer",
   demoVideo: "https://alpine.masteryhub.se/demo-video.mp4",
 };
 
@@ -1618,12 +1621,27 @@ export default async function KlubbpaketPage({ params }: { params: Promise<{ loc
       </section>
 
       <section className="mx-auto max-w-5xl px-4 pb-20 pt-4 sm:px-6 lg:px-8">
-        <CTABanner
-          title={copy.footerCtaTitle}
-          description={copy.footerCtaDesc}
-          showBrand
-          product="Alpine Mastery"
-        />
+        <section className="mt-16 rounded-2xl border border-accent/30 bg-gradient-to-br from-bg-secondary to-bg-card p-8 text-center sm:p-10">
+          <p className="mb-3 text-xs font-semibold uppercase tracking-widest text-accent">Alpine Mastery</p>
+          <h2 className="mb-3 text-2xl font-bold text-white sm:text-3xl">{copy.footerCtaTitle}</h2>
+          <p className="mx-auto mt-3 max-w-xl text-text-secondary">{copy.footerCtaDesc}</p>
+          <div className="mt-8 flex flex-col justify-center gap-4 sm:flex-row">
+            <AppLink
+              href={productUrls.startTrialBanner}
+              placement="banner_free"
+              className="inline-flex items-center justify-center rounded-xl bg-accent px-8 py-4 text-base font-bold text-bg-primary transition hover:bg-accent-hover"
+            >
+              {copy.ctaStartOrg}
+            </AppLink>
+            <AppLink
+              href={productUrls.bookDemoBanner}
+              placement="banner_account"
+              className="inline-flex items-center justify-center rounded-xl border border-accent px-8 py-4 text-base font-semibold text-accent transition hover:bg-accent/10"
+            >
+              {copy.ctaBookDemo}
+            </AppLink>
+          </div>
+        </section>
       </section>
     </main>
   );
