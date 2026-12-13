@@ -186,7 +186,7 @@ const localeContent: Record<string, LocaleCopy> = {
       "Spåra coachtilldelningar och roller",
       "Granska klubbaktivitet och analysvolym",
     ],
-    coachWorkflowBadge: "Coach arbetsflöde",
+    coachWorkflowBadge: "Coachens arbetsflöde",
     coachWorkflowTitle: "Ge coacher ett arbetsflöde som håller åkare i rörelse framåt.",
     coachWorkflowDesc:
       "Coacher får en dashboard för tilldelade åkare, verktyg för gruppträning och inbyggt AI-stöd som gör feedback snabbare och mer konsekvent.",
