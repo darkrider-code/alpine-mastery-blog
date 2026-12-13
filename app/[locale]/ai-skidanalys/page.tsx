@@ -96,7 +96,7 @@ const localeContent: Record<string, LocaleCopy> = {
     howBody2:
       "Alpine Mastery använder AI för att analysera din skidteknik från en kort video. Ladda upp ett klipp, få en personlig analys – med förbättringstips, övningar och betyg. Testa gratis.",
     demoHeading: "Se en riktig analys",
-    demoSubtext: "En komplett AI-rapport från en riktig åkare – ingen inloggning krävs.",
+    demoSubtext: "Ett utdrag ur en analys. Ingen inloggning behövs.",
     demoLabel: "Demo",
     demoPlaceholder: "Demovideo – lägg till den riktiga produktdemon här när den finns tillgänglig.",
     sampleMeta: "Slalom · Expert · 95/100",
@@ -248,7 +248,7 @@ const localeContent: Record<string, LocaleCopy> = {
     howBody2:
       "Alpine Mastery uses AI to analyze your ski technique from a short video. Upload a clip, get a personal analysis – with improvement tips, drills, and a score. Try it for free.",
     demoHeading: "See a real analysis",
-    demoSubtext: "A complete AI report from a real skier – no login required.",
+    demoSubtext: "An excerpt from an analysis. No sign-in required.",
     demoLabel: "Demo",
     demoPlaceholder: "Demo video – add the real product demo asset here when available.",
     sampleMeta: "Slalom · Expert · 95/100",
@@ -400,7 +400,7 @@ const localeContent: Record<string, LocaleCopy> = {
     howBody2:
       "Alpine Mastery bruker AI for å analysere skiteknikken din fra en kort video. Last opp et klipp, få en personlig analyse – med forbedringstips, øvelser og vurdering. Prøv gratis.",
     demoHeading: "Se en ekte analyse",
-    demoSubtext: "En komplett AI-rapport fra en ekte skiløper – ingen innlogging kreves.",
+    demoSubtext: "Et utdrag fra en analyse. Du trenger ikke å logge inn.",
     demoLabel: "Demo",
     demoPlaceholder: "Demovideo – legg til den ekte produktdemon her når den er tilgjengelig.",
     sampleMeta: "Slalåm · Ekspert · 95/100",
@@ -552,7 +552,7 @@ const localeContent: Record<string, LocaleCopy> = {
     howBody2:
       "Alpine Mastery bruger AI til at analysere din skidteknik fra en kort video. Upload et klip, få en personlig analyse – med forbedringstips, øvelser og karakter. Test gratis.",
     demoHeading: "Se en rigtig analyse",
-    demoSubtext: "En komplet AI-rapport fra en rigtig skiløber – ingen login kræves.",
+    demoSubtext: "Et uddrag af en analyse. Du behøver ikke at logge ind.",
     demoLabel: "Demo",
     demoPlaceholder: "Demovideo – tilføj den rigtige produktdemo her, når den er tilgængelig.",
     sampleMeta: "Slalom · Ekspert · 95/100",
@@ -704,7 +704,7 @@ const localeContent: Record<string, LocaleCopy> = {
     howBody2:
       "Alpine Mastery käyttää tekoälyä laskutekniikkasi analysointiin lyhyestä videosta. Lataa pätkä, saat henkilökohtaisen analyysin – parannusvinkkejä, harjoitteita ja arvosanan. Kokeile ilmaiseksi.",
     demoHeading: "Katso oikea analyysi",
-    demoSubtext: "Täydellinen tekoälyraportti oikealta laskijalta – kirjautumista ei tarvita.",
+    demoSubtext: "Ote analyysistä. Kirjautumista ei tarvita.",
     demoLabel: "Demo",
     demoPlaceholder: "Demovideo – lisää oikea tuotedemo tähän, kun se on saatavilla.",
     sampleMeta: "Pujottelu · Asiantuntija · 95/100",
@@ -856,7 +856,7 @@ const localeContent: Record<string, LocaleCopy> = {
     howBody2:
       "Alpine Mastery nutzt KI, um deine Skitechnik aus einem kurzen Video zu analysieren. Lade einen Clip hoch und erhalte eine persönliche Analyse – mit Verbesserungstipps, Übungen und Bewertung. Teste es kostenlos.",
     demoHeading: "Sieh dir eine echte Analyse an",
-    demoSubtext: "Ein vollständiger KI-Bericht eines echten Skifahrers – keine Anmeldung erforderlich.",
+    demoSubtext: "Ein Auszug aus einer Analyse. Keine Anmeldung erforderlich.",
     demoLabel: "Demo",
     demoPlaceholder: "Demovideo – füge hier die echte Produktdemo hinzu, sobald sie verfügbar ist.",
     sampleMeta: "Slalom · Experte · 95/100",
@@ -1008,7 +1008,7 @@ const localeContent: Record<string, LocaleCopy> = {
     howBody2:
       "Alpine Mastery utilise l’IA pour analyser ta technique de ski à partir d’une courte vidéo. Télécharge une séquence, obtiens une analyse personnelle – avec conseils d’amélioration, exercices et note. Essaie gratuitement.",
     demoHeading: "Voir une vraie analyse",
-    demoSubtext: "Un rapport IA complet d’un vrai skieur – sans connexion requise.",
+    demoSubtext: "Un extrait d’analyse, sans connexion.",
     demoLabel: "Démo",
     demoPlaceholder: "Vidéo de démo – ajoute la vraie démo produit ici lorsqu’elle sera disponible.",
     sampleMeta: "Slalom · Expert · 95/100",
@@ -1160,7 +1160,7 @@ const localeContent: Record<string, LocaleCopy> = {
     howBody2:
       "Alpine Mastery gebruikt AI om je skitechniek uit een korte video te analyseren. Upload een filmpje, ontvang een persoonlijke analyse – met verbeteringssuggesties, oefeningen en score. Probeer gratis.",
     demoHeading: "Bekijk een echte analyse",
-    demoSubtext: "Een compleet AI-rapport van een echte skiër – geen login vereist.",
+    demoSubtext: "Een fragment uit een analyse. Inloggen is niet nodig.",
     demoLabel: "Demo",
     demoPlaceholder: "Demovideo – voeg hier de echte productdemo toe zodra deze beschikbaar is.",
     sampleMeta: "Slalom · Expert · 95/100",
@@ -1448,8 +1448,7 @@ export default async function AiskidanalysPage({ params }: { params: Promise<{ l
             <p className="mt-6 text-lg leading-8 text-text-secondary">{copy.howBody2}</p>
           </div>
 
-          <AppLink placement="analysis_demo"
-            href="https://alpine.masteryhub.se/"
+          <a href="#exempelrapport"
             className="group block rounded-3xl border border-border bg-gradient-to-br from-accent/10 to-slate-900 p-8 transition hover:border-accent/50"
           >
             <div className="mb-4 flex items-center justify-between text-sm font-semibold uppercase tracking-[0.18em] text-accent">
@@ -1459,11 +1458,11 @@ export default async function AiskidanalysPage({ params }: { params: Promise<{ l
             <div className="rounded-2xl border border-dashed border-accent/40 bg-slate-950/60 p-4 text-sm text-text-secondary">
               {copy.demoSubtext}
             </div>
-          </AppLink>
+          </a>
         </div>
       </section>
 
-      <section className="border-y border-border bg-bg-secondary/60 py-20">
+      <section id="exempelrapport" className="scroll-mt-24 border-y border-border bg-bg-secondary/60 py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="mb-10 text-center">
             <h2 className="text-3xl font-bold text-white sm:text-4xl">{copy.demoHeading}</h2>
