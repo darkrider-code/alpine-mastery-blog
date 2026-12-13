@@ -106,8 +106,8 @@ const localeContent: Record<string, LocaleCopy> = {
       "En elitnivåslalom som visar exceptionell teknisk precision, mycket stora kantvinklar och en världsklass-lugn överkropp på en brant race-linje.",
     problemsLabel: "Identifierade problem",
     problems: [
-      "Lätt höftlutning vid avslutningen av svängen i den brantaste sektionen.",
-      "Tillfällig dragning i underskidan under höghastighetsovergången.",
+      "Lätt bäckenlutning vid avslutningen av svängen i det brantaste partiet.",
+      "Innerskidan släpar ibland i övergången mellan svängarna i hög fart.",
     ],
     testimonialsHeading: "Vad våra användare säger",
     testimonials: [
@@ -410,8 +410,8 @@ const localeContent: Record<string, LocaleCopy> = {
       "En elite-slalåkkjøring som viser enestående teknisk presisjon, massive kantvinkler og en verdensklasse rolig overkropp på en bratt racing-linje.",
     problemsLabel: "Identifiserte problemer",
     problems: [
-      "Litt bekkenvinkel ved svengslutt på den bratteste delen.",
-      "Noen ganger slitas innerski under høyhastighetsovergangen.",
+      "Lett helling i bekkenet mot slutten av svingen i den bratteste delen.",
+      "Innerskien sleper av og til i overgangen ved høy fart.",
     ],
     testimonialsHeading: "Hva brukerne våre sier",
     testimonials: [
@@ -562,8 +562,8 @@ const localeContent: Record<string, LocaleCopy> = {
       "En elite-slalom, der viser exceptionel teknisk præcision, massive kantvinkler og en verdensklasse rolig overkrop på en stejl race-linje.",
     problemsLabel: "Identificerede problemer",
     problems: [
-      "Let vægtforskydning i slutningen af svinget på det stejleste stykke.",
-      "Lejlighedsvis inderskibevægelse under højhastighedsovergangen.",
+      "Let hældning af bækkenet i slutningen af svinget på det stejleste stykke.",
+      "Inderskien slæber af og til i overgangen ved høj fart.",
     ],
     testimonialsHeading: "Hvad vores brugere siger",
     testimonials: [
@@ -715,7 +715,7 @@ const localeContent: Record<string, LocaleCopy> = {
     problemsLabel: "Tunnistetut ongelmat",
     problems: [
       "Lievä lantion kallistus käännöksen lopussa jyrkimmällä osuudella.",
-      "Satunnainen sisäsuksen veto nopeassa siirtymävaiheessa.",
+      "Sisäsuksi laahaa ajoittain nopeassa siirtymävaiheessa.",
     ],
     testimonialsHeading: "Mitä käyttäjämme sanovat",
     testimonials: [
@@ -867,7 +867,7 @@ const localeContent: Record<string, LocaleCopy> = {
     problemsLabel: "Erkannte Probleme",
     problems: [
       "Leichte Beckenneigung am Ende des Schwungs im steilsten Abschnitt.",
-      "Gelegentliches Ziehen des Innenskis beim Übergang mit hoher Geschwindigkeit.",
+      "Der Innenski schleift gelegentlich beim Übergang mit hoher Geschwindigkeit.",
     ],
     testimonialsHeading: "Was unsere Nutzer sagen",
     testimonials: [
@@ -1171,7 +1171,7 @@ const localeContent: Record<string, LocaleCopy> = {
     problemsLabel: "Geïdentificeerde problemen",
     problems: [
       "Lichte bekkenkanteling aan het einde van de bocht in het steilste gedeelte.",
-      "Af en toe binnenski drag tijdens de hoogsnelheids-overgang.",
+      "De binnenski sleept af en toe tijdens de overgang op hoge snelheid.",
     ],
     testimonialsHeading: "Wat onze gebruikers zeggen",
     testimonials: [
