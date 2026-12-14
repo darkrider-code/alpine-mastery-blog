@@ -231,7 +231,7 @@ const localeContent: Record<string, LocaleCopy> = {
       cta: "Starta Gratis",
     },
     mainCta: "Gratis Analys",
-    secondaryCta: "Starta Gratis",
+    secondaryCta: "Skapa familjekonto",
     metaDescription:
       "AI-skidanalys för skidåkare, tränare och klubbar. Ladda upp en video och få personlig feedback om teknik, timing, kantvinkel och linjeval.",
     schemaName: "Alpine Mastery AI-skidanalys",
@@ -383,7 +383,7 @@ const localeContent: Record<string, LocaleCopy> = {
       cta: "Start Free",
     },
     mainCta: "Free Analysis",
-    secondaryCta: "Start Free",
+    secondaryCta: "Create a family account",
     metaDescription:
       "AI ski analysis for skiers, coaches, and clubs. Upload a video and get personalized feedback on technique, timing, edge angles, and line choice.",
     schemaName: "Alpine Mastery AI Ski Analysis",
