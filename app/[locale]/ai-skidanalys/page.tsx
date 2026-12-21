@@ -535,7 +535,7 @@ const localeContent: Record<string, LocaleCopy> = {
       cta: "Start gratis",
     },
     mainCta: "Gratis analyse",
-    secondaryCta: "Start gratis",
+    secondaryCta: "Opprett familiekonto",
     metaDescription:
       "AI-skiteknikanalyse for skiløpere, trenere og klubber. Last opp en video og få personlig tilbakemelding om teknikk, timing, kantvinkel og linjeføring.",
     schemaName: "Alpine Mastery AI-skiteknikanalyse",
@@ -687,7 +687,7 @@ const localeContent: Record<string, LocaleCopy> = {
       cta: "Start gratis",
     },
     mainCta: "Gratis analyse",
-    secondaryCta: "Start gratis",
+    secondaryCta: "Opret familiekonto",
     metaDescription:
       "AI-skidteknikanalyse for skiløbere, trænere og klubber. Upload en video og få personlig feedback om teknik, timing, kantvinkel og linjeføring.",
     schemaName: "Alpine Mastery KI-Skianalyse",
@@ -839,7 +839,7 @@ const localeContent: Record<string, LocaleCopy> = {
       cta: "Aloita ilmaiseksi",
     },
     mainCta: "Ilmainen analyysi",
-    secondaryCta: "Aloita ilmaiseksi",
+    secondaryCta: "Luo perhetili",
     metaDescription:
       "Tekoälypohjainen laskuanalyysi laskijoille, valmentajille ja seuroille. Lataa video ja saat henkilökohtaista palautetta tekniikasta, ajoituksesta, kanttikulmasta ja linjanvalinnasta.",
     schemaName: "Alpine Mastery tekoälypohjainen laskuanalyysi",
@@ -991,7 +991,7 @@ const localeContent: Record<string, LocaleCopy> = {
       cta: "Kostenlos starten",
     },
     mainCta: "Kostenlose Analyse",
-    secondaryCta: "Kostenlos starten",
+    secondaryCta: "Familienkonto erstellen",
     metaDescription:
       "KI-Skianalyse für Skifahrer, Trainer und Vereine. Lade ein Video hoch und erhalte persönliches Feedback zu Technik, Timing, Kantenwinkel und Linienwahl.",
     schemaName: "Alpine Mastery KI-Skianalyse",
@@ -1143,7 +1143,7 @@ const localeContent: Record<string, LocaleCopy> = {
       cta: "Démarrer gratuitement",
     },
     mainCta: "Analyse gratuite",
-    secondaryCta: "Démarrer gratuitement",
+    secondaryCta: "Créer un compte familial",
     metaDescription:
       "Analyse IA du ski pour skieurs, entraîneurs et clubs. Télécharge une vidéo et reçois un retour personnel sur la technique, le timing, l’angle de carre et le choix de ligne.",
     schemaName: "Alpine Mastery Analyse IA du ski",
@@ -1295,7 +1295,7 @@ const localeContent: Record<string, LocaleCopy> = {
       cta: "Gratis starten",
     },
     mainCta: "Gratis analyse",
-    secondaryCta: "Gratis starten",
+    secondaryCta: "Gezinsaccount aanmaken",
     metaDescription:
       "AI-skitechniekanalyse voor skiërs, coaches en clubs. Upload een video en ontvang persoonlijke feedback over techniek, timing, kantangle en lijnkeuze.",
     schemaName: "Alpine Mastery AI-skitechniekanalyse",
@@ -1689,3 +1689,4 @@ export default async function AiskidanalysPage({ params }: { params: Promise<{ l
     </main>
   );
 }
+
