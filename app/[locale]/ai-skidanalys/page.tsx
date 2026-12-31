@@ -89,10 +89,10 @@ const localeContent: Record<string, LocaleCopy> = {
     title: "Bemästra Berget med AI – ",
     highlight: "Skidteknikanalys som fungerar",
     subtext:
-      "Alpine Mastery analyserar dina åk bild för bild och ger personlig feedback som utvecklas med dig över tid.",
+      "Alpine Mastery analyserar dina videoklipp och ger personlig feedback som utvecklas med dig över tid.",
     howHeading: "Så fungerar vår AI-skidanalys",
     howBody1:
-      "Alpine Mastery använder avancerad AI för att analysera din skidteknik bild för bild – kantvinkel, tryckfördelning, timing och linjeval. Perfekt för skidåkare, tränare och klubbar.",
+      "Alpine Mastery granskar synlig skidteknik i klippet, exempelvis kantning, timing och linjeval när filmen ger tillräckligt underlag.",
     howBody2:
       "Alpine Mastery använder AI för att analysera din skidteknik från en kort video. Ladda upp ett klipp, få en personlig analys – med förbättringstips, övningar och betyg. Testa gratis.",
     demoHeading: "Se en riktig analys",
@@ -130,7 +130,7 @@ const localeContent: Record<string, LocaleCopy> = {
     cards: [
       {
         title: "Ladda upp ditt åk",
-        text: "Dela en kort video av ditt åk. Vår AI-skidanalys granskar bild för bild – kantvinkel, timing, linjeval och mer.",
+        text: "Dela en kort video av ditt åk. Få återkoppling på det som går att se i filmen.",
       },
       {
         title: "Direkt AI-skidanalys",
@@ -214,7 +214,7 @@ const localeContent: Record<string, LocaleCopy> = {
       paidLabel: "Fullt medlemskap",
       rows: [
         ["Videoanalyser", "1 AI-skidanalys (begränsad historik)", "Obegränsade AI-skidanalyser + full progressionsspårning"],
-        ["Feedbackdjup", "Full teknisk genomgång", "Full teknisk genomgång"],
+        ["Feedbackdjup", "Hel åkarrapport", "Åkarrapport + fördjupad tränaranalys"],
         ["Analyshistorik", "Begränsad till 1 analys", "Full progressionsspårning"],
         ["Barmarksträning", "Personliga program", "Personliga barmarks- och skidträningsprogram baserade på din teknik"],
         ["Tränare AI-chatt", "För tränare", "För tränare"],
@@ -227,7 +227,7 @@ const localeContent: Record<string, LocaleCopy> = {
     pricing: {
       heading: "✨ Alpine Mastery Medlemskap – Din väg till bättre skidteknik",
       body:
-        "Få obegränsade AI-skidanalyser och personlig feedback direkt. Begär manuell coachgranskning när du vill, och spåra din teknikprogression över tid. Snabb återkoppling med möjlighet till fördjupad coaching när du behöver det.",
+        "Få fördjupad tränaranalys och jämför dina kommande åk inom samma gren. Prova i 30 dagar om du är berättigad till en första månadsprenumeration. Betalkort krävs; ordinarie månadspris debiteras därefter om du inte avbryter före första debiteringen.",
       cta: "Starta Gratis",
     },
     mainCta: "Gratis Analys",
@@ -241,10 +241,10 @@ const localeContent: Record<string, LocaleCopy> = {
     title: "Master the mountain with AI – ",
     highlight: "Ski technique analysis that works",
     subtext:
-      "Alpine Mastery analyzes your runs frame by frame and gives you personalized feedback that improves with you over time.",
+      "Alpine Mastery analyzes your ski videos and gives you personalized feedback as you progress.",
     howHeading: "How our AI ski analysis works",
     howBody1:
-      "Alpine Mastery uses advanced AI to analyze your ski technique frame by frame – edge angle, pressure distribution, timing, and line choice. Perfect for skiers, coaches, and clubs.",
+      "Alpine Mastery reviews visible technique, such as edging, timing and line choice when the video provides sufficient evidence.",
     howBody2:
       "Alpine Mastery uses AI to analyze your ski technique from a short video. Upload a clip, get a personal analysis – with improvement tips, drills, and a score. Try it for free.",
     demoHeading: "See a real analysis",
@@ -282,7 +282,7 @@ const localeContent: Record<string, LocaleCopy> = {
     cards: [
       {
         title: "Upload your run",
-        text: "Share a short video of your run. Our AI ski analysis reviews each frame – edge angle, timing, line choice, and more.",
+        text: "Share a short video of your run. Receive feedback on what can be seen in the clip.",
       },
       {
         title: "Instant AI ski analysis",
@@ -366,7 +366,7 @@ const localeContent: Record<string, LocaleCopy> = {
       paidLabel: "Full membership",
       rows: [
         ["Video analyses", "1 AI ski analysis (limited history)", "Unlimited AI ski analyses + full progression tracking"],
-        ["Feedback depth", "Full technical review", "Full technical review"],
+        ["Feedback depth", "Full athlete report", "Athlete report + detailed coach analysis"],
         ["Analysis history", "Limited to 1 analysis", "Full progression tracking"],
         ["Dryland training", "Personal programs", "Personal dryland and ski training programs based on your technique"],
         ["Coach AI chat", "For coaches", "For coaches"],
@@ -379,7 +379,7 @@ const localeContent: Record<string, LocaleCopy> = {
     pricing: {
       heading: "✨ Alpine Mastery Membership – Your path to better skiing",
       body:
-        "Get unlimited AI ski analyses and direct personal feedback. Request manual coach review whenever you want, and track your technical progression over time. Fast feedback with deeper coaching options when you need them.",
+        "Unlock detailed coach analysis and compare future runs in the same discipline. Eligible first-time monthly subscribers can try for 30 days. A card is required; the regular monthly price is charged afterward unless you cancel before the first charge.",
       cta: "Start Free",
     },
     mainCta: "Free Analysis",
@@ -393,10 +393,10 @@ const localeContent: Record<string, LocaleCopy> = {
     title: "Mester fjellet med AI – ",
     highlight: "Skiteknikanalyse som fungerer",
     subtext:
-      "Alpine Mastery analyserer dine kjøringer bilde for bilde og gir personlig tilbakemelding som utvikler seg med deg over tid.",
+      "Alpine Mastery analyserer skivideoene dine og gir personlig tilbakemelding mens du utvikler deg.",
     howHeading: "Slik fungerer AI-skiteknikanalysen vår",
     howBody1:
-      "Alpine Mastery bruker avansert AI for å analysere skiteknikken din bilde for bilde – kantvinkel, trykkfordeling, timing og linjeføring. Perfekt for skiløpere, trenere og klubber.",
+      "Alpine Mastery vurderer synlig skiteknikk, som kanting, timing og linjevalg når videoen gir tilstrekkelig grunnlag.",
     howBody2:
       "Alpine Mastery bruker AI for å analysere skiteknikken din fra en kort video. Last opp et klipp, få en personlig analyse – med forbedringstips, øvelser og vurdering. Prøv gratis.",
     demoHeading: "Se en ekte analyse",
@@ -434,7 +434,7 @@ const localeContent: Record<string, LocaleCopy> = {
     cards: [
       {
         title: "Last opp kjøringen din",
-        text: "Del en kort video fra kjøringen din. Vår AI-skiteknikanalyse går gjennom hvert bilde – kantvinkel, timing, linjeføring og mer.",
+        text: "Del en kort video fra kjøringen din. Få tilbakemelding på det som kan ses i filmen.",
       },
       {
         title: "Direkte AI-skiteknikanalyse",
@@ -518,7 +518,7 @@ const localeContent: Record<string, LocaleCopy> = {
       paidLabel: "Fullt medlemskap",
       rows: [
         ["Videoanalyser", "1 AI-skiteknikanalyse (begrenset historikk)", "Ubegrensede AI-skiteknikanalyser + full progresjonssporing"],
-        ["Tilbakemeldingsdybde", "Full teknisk gjennomgang", "Full teknisk gjennomgang"],
+        ["Tilbakemeldingsdybde", "Full løperrapport", "Løperrapport + fordypet treneranalyse"],
         ["Analysehistorikk", "Begrenset til 1 analyse", "Full progresjonssporing"],
         ["Barmarkstrening", "Personlige programmer", "Personlige barmarks- og skitreningsprogrammer basert på teknikken din"],
         ["Trener AI-chat", "For trenere", "For trenere"],
@@ -531,7 +531,7 @@ const localeContent: Record<string, LocaleCopy> = {
     pricing: {
       heading: "✨ Alpine Mastery-medlemskap – Veien til bedre skiteknikk",
       body:
-        "Få ubegrensede AI-skiteknikanalyser og personlig tilbakemelding direkte. Be om manuell trenergranskning når du vil, og spor teknikkutviklingen over tid. Rask tilbakemelding med mulighet for dypere coaching når du trenger det.",
+        "Få fordypet treneranalyse og sammenlign nye kjøringer i samme disiplin. Kvalifiserte førstegangsabonnenter på månedsplanen kan prøve gratis i 30 dager. Betalingskort kreves; ordinær månedspris belastes deretter hvis du ikke avslutter før første trekk.",
       cta: "Start gratis",
     },
     mainCta: "Gratis analyse",
@@ -545,10 +545,10 @@ const localeContent: Record<string, LocaleCopy> = {
     title: "Mester bjerget med AI – ",
     highlight: "Skidteknikanalyse der virker",
     subtext:
-      "Alpine Mastery analyserer dine ture billede for billede og giver personlig feedback, der udvikler sig med dig over tid.",
+      "Alpine Mastery analyserer dine skivideoer og giver personlig feedback, mens du udvikler dig.",
     howHeading: "Sådan fungerer vores AI-skidteknikanalyse",
     howBody1:
-      "Alpine Mastery bruger avanceret AI til at analysere din skidteknik billede for billede – kantvinkel, trykfordeling, timing og linjeføring. Perfekt til skiløbere, trænere og klubber.",
+      "Alpine Mastery vurderer synlig skiteknik, såsom kantning, timing og linjevalg, når videoen giver tilstrækkeligt grundlag.",
     howBody2:
       "Alpine Mastery bruger AI til at analysere din skidteknik fra en kort video. Upload et klip, få en personlig analyse – med forbedringstips, øvelser og karakter. Test gratis.",
     demoHeading: "Se en rigtig analyse",
@@ -586,7 +586,7 @@ const localeContent: Record<string, LocaleCopy> = {
     cards: [
       {
         title: "Upload din tur",
-        text: "Del en kort video af din tur. Vores AI-skidteknikanalyse gennemgår hvert billede – kantvinkel, timing, linjeføring og mere.",
+        text: "Del en kort video af dit løb. Få feedback på det, der kan ses i klippet.",
       },
       {
         title: "Øjeblikkelig AI-skidteknikanalyse",
@@ -670,7 +670,7 @@ const localeContent: Record<string, LocaleCopy> = {
       paidLabel: "Fuldt medlemskab",
       rows: [
         ["Videoanalyser", "1 AI-skidteknikanalyse (begrænset historik)", "Ubegrænsede AI-skidteknikanalyser + fuld progressionssporing"],
-        ["Feedbackdybde", "Fuld teknisk gennemgang", "Fuld teknisk gennemgang"],
+        ["Feedbackdybde", "Fuld skiløberrapport", "Skiløberrapport + uddybende træneranalyse"],
         ["Analysehistorik", "Begrænset til 1 analyse", "Fuld progressionssporing"],
         ["Tørtræning", "Personlige programmer", "Personlige tørtrænings- og skitræningsprogrammer baseret på din teknik"],
         ["Træner AI-chat", "For trænere", "For trænere"],
@@ -683,7 +683,7 @@ const localeContent: Record<string, LocaleCopy> = {
     pricing: {
       heading: "✨ Alpine Mastery-medlemskab – Din vej til bedre skidteknik",
       body:
-        "Få ubegrænsede AI-skidteknikanalyser og direkte personlig feedback. Anmod om manuel trænergennemgang, når du vil, og følg din tekniske progression over tid. Hurtig feedback med mulighed for dybere coaching, når du har brug for det.",
+        "Få uddybende træneranalyse og sammenlign nye løb i samme disciplin. Berettigede førstegangsabonnenter på månedsplanen kan prøve gratis i 30 dage. Betalingskort kræves; den normale månedspris opkræves derefter, medmindre du opsiger før første betaling.",
       cta: "Start gratis",
     },
     mainCta: "Gratis analyse",
@@ -697,10 +697,10 @@ const localeContent: Record<string, LocaleCopy> = {
     title: "Hallitse rinne tekoälyn avulla – ",
     highlight: "Laskutekniikka-analyysi, joka toimii",
     subtext:
-      "Alpine Mastery analysoi laskusi kuva kuv alta ja antaa henkilökohtaista palautetta, joka kehittyy kanssasi ajan myötä.",
+      "Alpine Mastery analysoi laskuvideosi ja antaa henkilökohtaista palautetta edistymisesi tueksi.",
     howHeading: "Näin tekoälypohjainen laskuanalyysimme toimii",
     howBody1:
-      "Alpine Mastery käyttää kehittynyttä tekoälyä laskutekniikkasi analysointiin kuva kuv alta – kanttikulma, painonjakauma, ajoitus ja linjanvalinta. Täydellinen laskijoille, valmentajille ja seuroille.",
+      "Alpine Mastery arvioi videolla näkyvää laskutekniikkaa, kuten kanttausta, ajoitusta ja linjanvalintaa, kun kuva antaa riittävät tiedot.",
     howBody2:
       "Alpine Mastery käyttää tekoälyä laskutekniikkasi analysointiin lyhyestä videosta. Lataa pätkä, saat henkilökohtaisen analyysin – parannusvinkkejä, harjoitteita ja arvosanan. Kokeile ilmaiseksi.",
     demoHeading: "Katso oikea analyysi",
@@ -738,7 +738,7 @@ const localeContent: Record<string, LocaleCopy> = {
     cards: [
       {
         title: "Lataa laskusi",
-        text: "Jaa lyhyt video laskustasi. Tekoälypohjainen laskuanalyysimme käy läpi jokaisen kuvan – kanttikulman, ajoituksen, linjanvalinnan ja paljon muuta.",
+        text: "Jaa lyhyt video laskustasi. Saat palautetta siitä, mitä videolta voidaan nähdä.",
       },
       {
         title: "Välitön tekoälyanalyysi",
@@ -822,7 +822,7 @@ const localeContent: Record<string, LocaleCopy> = {
       paidLabel: "Täysi jäsenyys",
       rows: [
         ["Videoanalyysit", "1 tekoälyanalyysi (rajoitettu historia)", "Rajoittamattomat tekoälyanalyysit + täysi kehityksen seuranta"],
-        ["Palautteen syvyys", "Täysi tekninen läpikäynti", "Täysi tekninen läpikäynti"],
+        ["Palautteen syvyys", "Koko laskijan raportti", "Laskijan raportti + syventävä valmentaja-analyysi"],
         ["Analyysihistoria", "Rajoitettu yhteen analyysiin", "Täysi kehityksen seuranta"],
         ["Kuivaharjoittelu", "Henkilökohtaiset ohjelmat", "Henkilökohtaiset kuiva- ja laskuharjoitteluohjelmat tekniikkasi perusteella"],
         ["Valmentajan tekoälychat", "Valmentajille", "Valmentajille"],
@@ -835,7 +835,7 @@ const localeContent: Record<string, LocaleCopy> = {
     pricing: {
       heading: "✨ Alpine Mastery -jäsenyys – Tie parempaan laskutekniikkaan",
       body:
-        "Saat rajoittamattomat tekoälyanalyysit ja suoran henkilökohtaisen palautteen. Pyydä manuaalinen valmentajan arvio milloin haluat ja seuraa tekniikkasi kehitystä ajan myötä. Nopea palaute mahdollisuudella syvempään valmennukseen, kun tarvitset sitä.",
+        "Saat syventävän valmentaja-analyysin ja voit verrata uusia laskuja samassa lajissa. Etuun oikeutetut ensimmäiset kuukausitilaajat voivat kokeilla 30 päivää maksutta. Maksukortti vaaditaan; normaalihinta veloitetaan sen jälkeen, ellet peruuta ennen ensimmäistä veloitusta.",
       cta: "Aloita ilmaiseksi",
     },
     mainCta: "Ilmainen analyysi",
@@ -849,10 +849,10 @@ const localeContent: Record<string, LocaleCopy> = {
     title: "Meistere den Berg mit KI – ",
     highlight: "Skitechnik-Analyse, die funktioniert",
     subtext:
-      "Alpine Mastery analysiert deine Schwünge Bild für Bild und gibt dir persönliches Feedback, das sich mit dir im Laufe der Zeit weiterentwickelt.",
+      "Alpine Mastery analysiert deine Skivideos und gibt dir persönliches Feedback für deine Entwicklung.",
     howHeading: "So funktioniert unsere KI-Skianalyse",
     howBody1:
-      "Alpine Mastery nutzt fortschrittliche KI, um deine Skitechnik Bild für Bild zu analysieren – Kantenwinkel, Druckverteilung, Timing und Linienwahl. Perfekt für Skifahrer, Trainer und Vereine.",
+      "Alpine Mastery beurteilt die sichtbare Skitechnik, zum Beispiel Kanteneinsatz, Timing und Linienwahl, sofern das Video ausreichend aussagekräftig ist.",
     howBody2:
       "Alpine Mastery nutzt KI, um deine Skitechnik aus einem kurzen Video zu analysieren. Lade einen Clip hoch und erhalte eine persönliche Analyse – mit Verbesserungstipps, Übungen und Bewertung. Teste es kostenlos.",
     demoHeading: "Sieh dir eine echte Analyse an",
@@ -890,7 +890,7 @@ const localeContent: Record<string, LocaleCopy> = {
     cards: [
       {
         title: "Lade deinen Lauf hoch",
-        text: "Teile ein kurzes Video deines Laufs. Unsere KI-Skianalyse prüft jedes Bild – Kantenwinkel, Timing, Linienwahl und mehr.",
+        text: "Teile ein kurzes Video deiner Fahrt. Erhalte Feedback zu dem, was im Clip sichtbar ist.",
       },
       {
         title: "Sofortige KI-Skianalyse",
@@ -974,7 +974,7 @@ const localeContent: Record<string, LocaleCopy> = {
       paidLabel: "Vollmitgliedschaft",
       rows: [
         ["Videoanalysen", "1 KI-Skianalyse (begrenzte Historie)", "Unbegrenzte KI-Skianalysen + vollständige Fortschrittsverfolgung"],
-        ["Feedbacktiefe", "Vollständige technische Überprüfung", "Vollständige technische Überprüfung"],
+        ["Feedbacktiefe", "Vollständiger Fahrerbericht", "Fahrerbericht + vertiefte Traineranalyse"],
         ["Analyse-Historie", "Begrenzt auf 1 Analyse", "Vollständige Fortschrittsverfolgung"],
         ["Trockentraining", "Persönliche Programme", "Persönliche Trocken- und Skitrainingsprogramme basierend auf deiner Technik"],
         ["Trainer-KI-Chat", "Für Trainer", "Für Trainer"],
@@ -987,7 +987,7 @@ const localeContent: Record<string, LocaleCopy> = {
     pricing: {
       heading: "✨ Alpine Mastery Mitgliedschaft – Dein Weg zu besserer Skitechnik",
       body:
-        "Erhalte unbegrenzte KI-Skianalysen und direktes persönliches Feedback. Fordere jederzeit eine manuelle Coach-Überprüfung an und verfolge deine technische Entwicklung im Laufe der Zeit. Schnelles Feedback mit der Möglichkeit zu tieferem Coaching, wenn du es brauchst.",
+        "Erhalte eine vertiefte Traineranalyse und vergleiche neue Fahrten in derselben Disziplin. Berechtigte Erstabonnenten des Monatsplans können 30 Tage kostenlos testen. Eine Zahlungskarte ist erforderlich; danach wird der reguläre Monatspreis berechnet, sofern du nicht vor der ersten Abbuchung kündigst.",
       cta: "Kostenlos starten",
     },
     mainCta: "Kostenlose Analyse",
@@ -1001,10 +1001,10 @@ const localeContent: Record<string, LocaleCopy> = {
     title: "Maîtrise la montagne avec l’IA – ",
     highlight: "Analyse de technique de ski qui marche",
     subtext:
-      "Alpine Mastery analyse tes descentes image par image et te donne un retour personnalisé qui s’améliore avec toi au fil du temps.",
+      "Alpine Mastery analyse tes vidéos de ski et fournit un retour personnalisé au fil de ta progression.",
     howHeading: "Comment fonctionne notre analyse IA du ski",
     howBody1:
-      "Alpine Mastery utilise une IA avancée pour analyser ta technique de ski image par image – angle de carre, répartition de la pression, timing et choix de ligne. Parfait pour les skieurs, entraîneurs et clubs.",
+      "Alpine Mastery évalue la technique visible, notamment la prise de carre, le timing et la trajectoire, lorsque la vidéo fournit suffisamment d’éléments.",
     howBody2:
       "Alpine Mastery utilise l’IA pour analyser ta technique de ski à partir d’une courte vidéo. Télécharge une séquence, obtiens une analyse personnelle – avec conseils d’amélioration, exercices et note. Essaie gratuitement.",
     demoHeading: "Voir une vraie analyse",
@@ -1042,7 +1042,7 @@ const localeContent: Record<string, LocaleCopy> = {
     cards: [
       {
         title: "Télécharge ta descente",
-        text: "Partage une courte vidéo de ta descente. Notre analyse IA du ski examine chaque image – angle de carre, timing, choix de ligne et plus encore.",
+        text: "Partage une courte vidéo de ta descente. Reçois un retour sur ce que l’on peut observer dans le clip.",
       },
       {
         title: "Analyse IA instantanée",
@@ -1126,7 +1126,7 @@ const localeContent: Record<string, LocaleCopy> = {
       paidLabel: "Abonnement complet",
       rows: [
         ["Analyses vidéo", "1 analyse IA du ski (historique limité)", "Analyses IA illimitées + suivi complet de la progression"],
-        ["Profondeur du retour", "Examen technique complet", "Examen technique complet"],
+        ["Profondeur du retour", "Rapport skieur complet", "Rapport skieur + analyse entraîneur approfondie"],
         ["Historique d’analyse", "Limité à 1 analyse", "Suivi complet de la progression"],
         ["Entraînement dryland", "Programmes personnels", "Programmes personnels de dryland et de ski basés sur ta technique"],
         ["Chat IA entraîneur", "Pour les entraîneurs", "Pour les entraîneurs"],
@@ -1139,7 +1139,7 @@ const localeContent: Record<string, LocaleCopy> = {
     pricing: {
       heading: "✨ Abonnement Alpine Mastery – Ton chemin vers une meilleure technique de ski",
       body:
-        "Obtiens des analyses IA de ski illimitées et un retour personnel direct. Demande un examen manuel par un coach quand tu veux, et suis ta progression technique dans le temps. Retour rapide avec possibilité de coaching approfondi quand tu en as besoin.",
+        "Accède à une analyse entraîneur approfondie et compare tes prochaines descentes dans la même discipline. Les nouveaux abonnés mensuels éligibles peuvent essayer gratuitement pendant 30 jours. Une carte est requise ; le tarif mensuel normal est ensuite facturé sauf résiliation avant le premier prélèvement.",
       cta: "Démarrer gratuitement",
     },
     mainCta: "Analyse gratuite",
@@ -1153,10 +1153,10 @@ const localeContent: Record<string, LocaleCopy> = {
     title: "Beheers de berg met AI – ",
     highlight: "Skitechniekanalyse die werkt",
     subtext:
-      "Alpine Mastery analyseert je runs beeld voor beeld en geeft je persoonlijke feedback die met jou mee groeit.",
+      "Alpine Mastery analyseert je skivideo’s en geeft persoonlijke feedback terwijl je vooruitgaat.",
     howHeading: "Hoe onze AI-skitechniekanalyse werkt",
     howBody1:
-      "Alpine Mastery gebruikt geavanceerde AI om je skitechniek beeld voor beeld te analyseren – kantangle, drukverdeling, timing en lijnkeuze. Perfect voor skiërs, coaches en clubs.",
+      "Alpine Mastery beoordeelt zichtbare techniek, zoals kanten, timing en lijnkeuze, wanneer de video voldoende informatie biedt.",
     howBody2:
       "Alpine Mastery gebruikt AI om je skitechniek uit een korte video te analyseren. Upload een filmpje, ontvang een persoonlijke analyse – met verbeteringssuggesties, oefeningen en score. Probeer gratis.",
     demoHeading: "Bekijk een echte analyse",
@@ -1194,7 +1194,7 @@ const localeContent: Record<string, LocaleCopy> = {
     cards: [
       {
         title: "Upload je run",
-        text: "Deel een korte video van je run. Onze AI-skitechniekanalyse bekijkt elk beeld – kantangle, timing, lijnkeuze en meer.",
+        text: "Deel een korte video van je afdaling. Ontvang feedback over wat zichtbaar is in de clip.",
       },
       {
         title: "Directe AI-skitechniekanalyse",
@@ -1278,7 +1278,7 @@ const localeContent: Record<string, LocaleCopy> = {
       paidLabel: "Volledig lidmaatschap",
       rows: [
         ["Videoanalyses", "1 AI-skianalyse (beperkte geschiedenis)", "Onbeperkte AI-skianalyses + volledige voortgangsregistratie"],
-        ["Feedbackdiepte", "Volledige technische review", "Volledige technische review"],
+        ["Feedbackdiepte", "Volledig skiërverslag", "Skiërverslag + uitgebreide coachanalyse"],
         ["Analysegeschiedenis", "Beperkt tot 1 analyse", "Volledige voortgangsregistratie"],
         ["Drylandtraining", "Persoonlijke programma’s", "Persoonlijke dryland- en skitrainingsprogramma’s op basis van je techniek"],
         ["Coach AI-chat", "Voor coaches", "Voor coaches"],
@@ -1291,7 +1291,7 @@ const localeContent: Record<string, LocaleCopy> = {
     pricing: {
       heading: "✨ Alpine Mastery Lidmaatschap – Je weg naar betere skitechniek",
       body:
-        "Krijg onbeperkte AI-skianalyses en directe persoonlijke feedback. Vraag wanneer je wilt een handmatige coachreview aan en volg je techniekprogressie in de tijd. Snelle feedback met de mogelijkheid tot diepere coaching wanneer je die nodig hebt.",
+        "Ontgrendel een uitgebreide coachanalyse en vergelijk volgende afdalingen binnen dezelfde discipline. Nieuwe maandabonnees die in aanmerking komen kunnen 30 dagen gratis proberen. Een betaalkaart is vereist; daarna betaal je de normale maandprijs, tenzij je vóór de eerste afschrijving opzegt.",
       cta: "Gratis starten",
     },
     mainCta: "Gratis analyse",
@@ -1374,7 +1374,7 @@ export default async function AiskidanalysPage({ params }: { params: Promise<{ l
       availability: "https://schema.org/InStock",
     },
     featureList: [
-      "Frame-by-frame ski technique analysis",
+      "Video-based ski technique analysis",
       "Personalized drill recommendations",
       "Coach review workflows",
       "Training history and progression tracking",
