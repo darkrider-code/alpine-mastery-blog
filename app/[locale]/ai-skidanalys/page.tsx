@@ -1,5 +1,4 @@
 import { getOpenGraphLocale } from "@/lib/landingMetadata";
-import AppLink from "@/components/AppLink";
 import { individualCopy } from "@/lib/individualCopy";
 import InlineCTA from "@/components/InlineCTA";
 import { BASE_MONTHLY_SEK, consumerPricing, formatConsumerPrice } from "@/lib/consumerPricing";
@@ -9,6 +8,7 @@ import { SUPPORTED_LOCALES } from "@/lib/translations";
 
 const productUrls = {
   freeAnalysis: "https://alpine.masteryhub.se/free-analysis",
+  sampleReport: "https://alpine.masteryhub.se/analysis/share/tmjY3pDcGz",
   createAccount: "https://alpine.masteryhub.se/auth?mode=signup&redirect=%2Ffamily",
 };
 
@@ -23,13 +23,7 @@ interface LocaleCopy {
   demoHeading: string;
   demoSubtext: string;
   demoLabel: string;
-  demoPlaceholder: string;
-  sampleMeta: string;
-  scoreLabel: string;
-  scoreValue: number;
-  headline: string;
-  problemsLabel: string;
-  problems: string[];
+  sampleCTA: string;
   testimonialsHeading: string;
   testimonials: { quote: string; author: string }[];
   cards: { title: string; text: string }[];
@@ -96,19 +90,9 @@ const localeContent: Record<string, LocaleCopy> = {
     howBody2:
       "Alpine Mastery använder AI för att analysera din skidteknik från en kort video. Ladda upp ett klipp, få en personlig analys – med förbättringstips, övningar och betyg. Testa gratis.",
     demoHeading: "Se en riktig analys",
-    demoSubtext: "Ett utdrag ur en analys. Ingen inloggning behövs.",
+    demoSubtext: "Hela exempelrapporten visar åkarfeedback, en konkret övning och tränaranalys. Ingen inloggning behövs.",
     demoLabel: "Demo",
-    demoPlaceholder: "Demovideo – lägg till den riktiga produktdemon här när den finns tillgänglig.",
-    sampleMeta: "Slalom · Expert · 95/100",
-    scoreLabel: "Totalpoäng",
-    scoreValue: 95,
-    headline:
-      "En elitnivåslalom som visar exceptionell teknisk precision, mycket stora kantvinklar och en världsklass-lugn överkropp på en brant race-linje.",
-    problemsLabel: "Identifierade problem",
-    problems: [
-      "Lätt bäckenlutning vid avslutningen av svängen i det brantaste partiet.",
-      "Innerskidan släpar ibland i övergången mellan svängarna i hög fart.",
-    ],
+    sampleCTA: "Öppna hela exempelrapporten",
     testimonialsHeading: "Vad våra användare säger",
     testimonials: [
       {
@@ -248,19 +232,9 @@ const localeContent: Record<string, LocaleCopy> = {
     howBody2:
       "Alpine Mastery uses AI to analyze your ski technique from a short video. Upload a clip, get a personal analysis – with improvement tips, drills, and a score. Try it for free.",
     demoHeading: "See a real analysis",
-    demoSubtext: "An excerpt from an analysis. No sign-in required.",
+    demoSubtext: "The full sample report shows athlete feedback, a practical drill and coach analysis. No sign-in required.",
     demoLabel: "Demo",
-    demoPlaceholder: "Demo video – add the real product demo asset here when available.",
-    sampleMeta: "Slalom · Expert · 95/100",
-    scoreLabel: "Total Score",
-    scoreValue: 95,
-    headline:
-      "An elite slalom run showing exceptional technical precision, massive edge angles, and a world-class quiet upper body on a steep racing grade.",
-    problemsLabel: "Identified issues",
-    problems: [
-      "Slight pelvic tilt at turn completion on the steepest section.",
-      "Occasional inside-ski drag during the high-speed transition.",
-    ],
+    sampleCTA: "Open the full sample report",
     testimonialsHeading: "What our users say",
     testimonials: [
       {
@@ -400,19 +374,9 @@ const localeContent: Record<string, LocaleCopy> = {
     howBody2:
       "Alpine Mastery bruker AI for å analysere skiteknikken din fra en kort video. Last opp et klipp, få en personlig analyse – med forbedringstips, øvelser og vurdering. Prøv gratis.",
     demoHeading: "Se en ekte analyse",
-    demoSubtext: "Et utdrag fra en analyse. Du trenger ikke å logge inn.",
+    demoSubtext: "Hele eksempelrapporten viser tilbakemelding til skiløperen, en konkret øvelse og treneranalyse. Du trenger ikke å logge inn.",
     demoLabel: "Demo",
-    demoPlaceholder: "Demovideo – legg til den ekte produktdemon her når den er tilgjengelig.",
-    sampleMeta: "Slalåm · Ekspert · 95/100",
-    scoreLabel: "Totalpoeng",
-    scoreValue: 95,
-    headline:
-      "En elite-slalåkkjøring som viser enestående teknisk presisjon, massive kantvinkler og en verdensklasse rolig overkropp på en bratt racing-linje.",
-    problemsLabel: "Identifiserte problemer",
-    problems: [
-      "Lett helling i bekkenet mot slutten av svingen i den bratteste delen.",
-      "Innerskien sleper av og til i overgangen ved høy fart.",
-    ],
+    sampleCTA: "Åpne hele eksempelrapporten",
     testimonialsHeading: "Hva brukerne våre sier",
     testimonials: [
       {
@@ -552,19 +516,9 @@ const localeContent: Record<string, LocaleCopy> = {
     howBody2:
       "Alpine Mastery bruger AI til at analysere din skidteknik fra en kort video. Upload et klip, få en personlig analyse – med forbedringstips, øvelser og karakter. Test gratis.",
     demoHeading: "Se en rigtig analyse",
-    demoSubtext: "Et uddrag af en analyse. Du behøver ikke at logge ind.",
+    demoSubtext: "Hele eksempelrapporten viser feedback til skiløberen, en konkret øvelse og træneranalyse. Du behøver ikke at logge ind.",
     demoLabel: "Demo",
-    demoPlaceholder: "Demovideo – tilføj den rigtige produktdemo her, når den er tilgængelig.",
-    sampleMeta: "Slalom · Ekspert · 95/100",
-    scoreLabel: "Samlet score",
-    scoreValue: 95,
-    headline:
-      "En elite-slalom, der viser exceptionel teknisk præcision, massive kantvinkler og en verdensklasse rolig overkrop på en stejl race-linje.",
-    problemsLabel: "Identificerede problemer",
-    problems: [
-      "Let hældning af bækkenet i slutningen af svinget på det stejleste stykke.",
-      "Inderskien slæber af og til i overgangen ved høj fart.",
-    ],
+    sampleCTA: "Åbn hele eksempelrapporten",
     testimonialsHeading: "Hvad vores brugere siger",
     testimonials: [
       {
@@ -704,19 +658,9 @@ const localeContent: Record<string, LocaleCopy> = {
     howBody2:
       "Alpine Mastery käyttää tekoälyä laskutekniikkasi analysointiin lyhyestä videosta. Lataa pätkä, saat henkilökohtaisen analyysin – parannusvinkkejä, harjoitteita ja arvosanan. Kokeile ilmaiseksi.",
     demoHeading: "Katso oikea analyysi",
-    demoSubtext: "Ote analyysistä. Kirjautumista ei tarvita.",
+    demoSubtext: "Koko esimerkkiraportti sisältää laskijan palautteen, konkreettisen harjoitteen ja valmentaja-analyysin. Kirjautumista ei tarvita.",
     demoLabel: "Demo",
-    demoPlaceholder: "Demovideo – lisää oikea tuotedemo tähän, kun se on saatavilla.",
-    sampleMeta: "Pujottelu · Asiantuntija · 95/100",
-    scoreLabel: "Kokonaispisteet",
-    scoreValue: 95,
-    headline:
-      "Elititason pujottelulasku, joka osoittaa poikkeuksellista teknistä tarkkuutta, valtavia kanttikulmia ja maailmanluokan rauhallista ylävartaloa jyrkällä kilpalinjalla.",
-    problemsLabel: "Tunnistetut ongelmat",
-    problems: [
-      "Lievä lantion kallistus käännöksen lopussa jyrkimmällä osuudella.",
-      "Sisäsuksi laahaa ajoittain nopeassa siirtymävaiheessa.",
-    ],
+    sampleCTA: "Avaa koko esimerkkiraportti",
     testimonialsHeading: "Mitä käyttäjämme sanovat",
     testimonials: [
       {
@@ -856,19 +800,9 @@ const localeContent: Record<string, LocaleCopy> = {
     howBody2:
       "Alpine Mastery nutzt KI, um deine Skitechnik aus einem kurzen Video zu analysieren. Lade einen Clip hoch und erhalte eine persönliche Analyse – mit Verbesserungstipps, Übungen und Bewertung. Teste es kostenlos.",
     demoHeading: "Sieh dir eine echte Analyse an",
-    demoSubtext: "Ein Auszug aus einer Analyse. Keine Anmeldung erforderlich.",
+    demoSubtext: "Der vollständige Beispielbericht zeigt Feedback für den Skifahrer, eine konkrete Übung und die Traineranalyse. Keine Anmeldung erforderlich.",
     demoLabel: "Demo",
-    demoPlaceholder: "Demovideo – füge hier die echte Produktdemo hinzu, sobald sie verfügbar ist.",
-    sampleMeta: "Slalom · Experte · 95/100",
-    scoreLabel: "Gesamtpunktzahl",
-    scoreValue: 95,
-    headline:
-      "Ein Slalomlauf auf Elite-Niveau mit außergewöhnlicher technischer Präzision, sehr großen Kantenwinkeln und einem ruhigen Oberkörper auf Weltklasse-Niveau auf einer steilen Rennlinie.",
-    problemsLabel: "Erkannte Probleme",
-    problems: [
-      "Leichte Beckenneigung am Ende des Schwungs im steilsten Abschnitt.",
-      "Der Innenski schleift gelegentlich beim Übergang mit hoher Geschwindigkeit.",
-    ],
+    sampleCTA: "Vollständigen Beispielbericht öffnen",
     testimonialsHeading: "Was unsere Nutzer sagen",
     testimonials: [
       {
@@ -1008,19 +942,9 @@ const localeContent: Record<string, LocaleCopy> = {
     howBody2:
       "Alpine Mastery utilise l’IA pour analyser ta technique de ski à partir d’une courte vidéo. Télécharge une séquence, obtiens une analyse personnelle – avec conseils d’amélioration, exercices et note. Essaie gratuitement.",
     demoHeading: "Voir une vraie analyse",
-    demoSubtext: "Un extrait d’analyse, sans connexion.",
+    demoSubtext: "Le rapport complet présente des conseils pour le skieur, un exercice concret et l’analyse du coach. Aucune connexion requise.",
     demoLabel: "Démo",
-    demoPlaceholder: "Vidéo de démo – ajoute la vraie démo produit ici lorsqu’elle sera disponible.",
-    sampleMeta: "Slalom · Expert · 95/100",
-    scoreLabel: "Score total",
-    scoreValue: 95,
-    headline:
-      "Une descente de slalom de haut niveau démontrant une précision technique exceptionnelle, de très grands angles de carre et un haut du corps très calme sur une pente raide.",
-    problemsLabel: "Problèmes identifiés",
-    problems: [
-      "Léger basculement du bassin à la fin du virage sur la partie la plus raide.",
-      "Frottement occasionnel du ski intérieur lors de la transition à grande vitesse.",
-    ],
+    sampleCTA: "Ouvrir le rapport d’exemple complet",
     testimonialsHeading: "Ce que disent nos utilisateurs",
     testimonials: [
       {
@@ -1160,19 +1084,9 @@ const localeContent: Record<string, LocaleCopy> = {
     howBody2:
       "Alpine Mastery gebruikt AI om je skitechniek uit een korte video te analyseren. Upload een filmpje, ontvang een persoonlijke analyse – met verbeteringssuggesties, oefeningen en score. Probeer gratis.",
     demoHeading: "Bekijk een echte analyse",
-    demoSubtext: "Een fragment uit een analyse. Inloggen is niet nodig.",
+    demoSubtext: "Het volledige voorbeeldrapport bevat feedback voor de skiër, een concrete oefening en coachanalyse. Inloggen is niet nodig. Het rapport is beschikbaar in het Engels.",
     demoLabel: "Demo",
-    demoPlaceholder: "Demovideo – voeg hier de echte productdemo toe zodra deze beschikbaar is.",
-    sampleMeta: "Slalom · Expert · 95/100",
-    scoreLabel: "Totaalscore",
-    scoreValue: 95,
-    headline:
-      "Een topslalomrun met uitzonderlijke technische precisie, enorme kanthoeken en een wereldklasse rustige bovenrug op een steile race-lijn.",
-    problemsLabel: "Geïdentificeerde problemen",
-    problems: [
-      "Lichte bekkenkanteling aan het einde van de bocht in het steilste gedeelte.",
-      "De binnenski sleept af en toe tijdens de overgang op hoge snelheid.",
-    ],
+    sampleCTA: "Open het volledige voorbeeldrapport (Engels)",
     testimonialsHeading: "Wat onze gebruikers zeggen",
     testimonials: [
       {
@@ -1469,34 +1383,12 @@ export default async function AiskidanalysPage({ params }: { params: Promise<{ l
             <p className="mt-3 text-text-secondary">{copy.demoSubtext}</p>
           </div>
 
-          <div className="rounded-3xl border border-border bg-bg-card p-6 shadow-xl shadow-sky-500/5 sm:p-8">
-            <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
-              <div className="text-sm text-text-secondary">{copy.sampleMeta}</div>
-              <div className="rounded-full border border-accent/30 bg-accent/10 px-3 py-1 text-sm font-semibold text-accent">
-                {copy.scoreLabel}: {copy.scoreValue}
-              </div>
-            </div>
-
-            <div className="grid gap-8 lg:grid-cols-[1.2fr_0.8fr]">
-              <div>
-                <div className="mb-6 h-2.5 w-full overflow-hidden rounded-full bg-slate-800">
-                  <div className="h-full w-[95%] rounded-full bg-gradient-to-r from-accent to-sky-300" />
-                </div>
-                <p className="text-lg leading-8 text-text-secondary">{copy.headline}</p>
-              </div>
-
-              <div className="rounded-2xl border border-border bg-slate-950/60 p-5">
-                <h3 className="mb-4 text-lg font-bold text-white">{copy.problemsLabel}</h3>
-                <ul className="space-y-3 text-text-secondary">
-                  {copy.problems.map((problem) => (
-                    <li key={problem} className="flex items-start gap-3">
-                      <span className="mt-1 h-2.5 w-2.5 rounded-full bg-accent" />
-                      <span>{problem}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
+          <div className="rounded-3xl border border-border bg-bg-card p-6 text-center shadow-xl shadow-sky-500/5 sm:p-8">
+            <InlineCTA url={productUrls.sampleReport} placement="analysis_landing_sample"
+              className="inline-flex items-center justify-center rounded-xl border border-accent px-6 py-4 text-base font-semibold text-accent transition hover:bg-accent/10"
+            >
+              {copy.sampleCTA}
+            </InlineCTA>
           </div>
         </div>
       </section>

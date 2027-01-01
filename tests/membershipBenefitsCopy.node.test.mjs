@@ -14,3 +14,19 @@ test("all eight localized comparisons explain the paid coach analysis distinctly
   }
   assert.match(source,/<CTABanner/);
 });
+
+test("all blog locales point to the current sample report without copying its scores", async () => {
+  const {copy,source} = await pageSource("ai-skidanalys");
+  for (const locale of ["sv","en","no","da","fi","de","fr","nl"]) {
+    assert.ok(copy[locale].sampleCTA.trim(),locale);
+    assert.ok(copy[locale].demoSubtext.trim(),locale);
+    assert.equal(copy[locale].scoreValue,undefined,locale);
+    assert.equal(copy[locale].headline,undefined,locale);
+  }
+  assert.match(copy.nl.sampleCTA,/Engels/);
+  assert.match(source,/sampleReport: "https:\/\/alpine\.masteryhub\.se\/analysis\/share\/tmjY3pDcGz"/);
+  assert.match(source,/id="exempelrapport"/);
+  assert.match(source,/href="#exempelrapport"/);
+  assert.match(source,/<InlineCTA url=\{productUrls\.sampleReport\} placement="analysis_landing_sample"/);
+  assert.doesNotMatch(source,/95\/100|w-\[95%\]/);
+});
